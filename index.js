@@ -62,7 +62,11 @@ async function getxG(){
             "Coventry": "Coventry City",
             "Hull": "Hull City",
             "Man Utd": "Man United",
-            "Ipswich": "Ipswich Town"
+            "Ipswich": "Ipswich Town",
+            "Barcelona": "Barça",
+            "FC Porto": "Porto",
+            "Borussia Dortmund": "Dortmund",
+            "Inter Milan": "Inter"
         }
 
         const response = await fetch("https://pitchodds.app/api/v1/fixtures")
